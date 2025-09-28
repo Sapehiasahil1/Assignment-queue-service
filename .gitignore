@@ -4,3 +4,7 @@
 nigel*
 target/
 .DS_Store
+# IntelliJ
+.idea/
+*.iml
+out/
